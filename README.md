@@ -1,4 +1,4 @@
-# On IYB groups 
+# A note on IYB groups 
 
 This repository contains supporting code for the paper 
 _A note on IYB groups_, by R. Cascella, and L. Vendramin.
