@@ -5,13 +5,17 @@ _A note on IYB groups_, by R. Cascella, and L. Vendramin.
 
 ## Files
 
-* `192.g`: The file constructs the IYB structure for the 36 groups of order 192 of Lemma 3.1.
-* `320.g`: The file constructs the IYB structure for the 2 groups of order 320 of Lemma 3.1.
-* `384.g`: The file shows that the group with ID [384,569] is not IYB.
+* `find.g`: Basic functions to find IYB structures (Lemma 3.2).
+* `XXX.g`: The file computes the list of groups of Lemma 3.1.
+* `192.g`: The file constructs the IYB structure for the 36 groups of order 192 of Lemma 3.1 (this proves Lemma 3.3). It takes about 4 hours.
+* `320.g`: The file constructs the IYB structure for the 2 groups of order 320 of Lemma 3.1 (this proves Lemma 3.3).
+* `384.g`: The file shows that the group with ID [384,569] is not IYB (Proposition 3.4).
+
+The `.log` files contain the output of these calculations.
 
 ## Data
 
-The folder constains all the IYB structures constructed. 
+The folder `data` contains all the IYB structures constructed. 
 
 ## How to use the data?
 
@@ -19,18 +23,19 @@ In the paper, we proved that all solvable groups of order 192 and 320 are IYB.
 Up to some exceptions, this follows from results existing in the literature.
 However, there are some particular cases to consider explicitly. 
 
-For example, one needs to construct explicitly a IYB structure on the group
+For example, one needs to construct explicitly an IYB structure on the group
 with ID `[192,180]`. The folder `data` contains these structures. To use this
 information, one needs to proceed as follows. 
 
 ### Example 
 
-We will use the IYB structure on the group with ID `[192,180]`. 
+We will use the IYB structure on the group with ID `[192,180]` 
+and check that the data of the file is indeed a brace. 
 
 ```
 gap> LoadPackage("YangBaxter");
 true
-gap> Read("b192_180.g");
+gap> Read("data/b192_180.g");
 gap> br := Skewbrace(b192_180);;
 gap> mul := UnderlyingMultiplicativeGroup(br);;
 gap> IdGroup(mul);
@@ -38,4 +43,7 @@ gap> IdGroup(mul);
 gap> add := UnderlyingAdditiveGroup(br);;
 gap> AbelianInvariants(add);
 [ 2, 2, 3, 4, 4 ]
+gap> IS_BRACE(br);
+true
 ```
+
