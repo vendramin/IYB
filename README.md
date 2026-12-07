@@ -3,6 +3,9 @@
 This repository contains supporting code for the paper 
 _A note on IYB groups_, by R. Cascella, and L. Vendramin.
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24935831.svg)](https://doi.org/10.5281/zenodo.24935831)
+
+
 ## Files
 
 * `find.g`: Basic functions to find IYB structures (Lemma 3.2).
