@@ -1,7 +1,7 @@
 # A note on IYB groups 
 
 This repository contains supporting code for the paper 
-_A note on IYB groups_, by R. Cascella, and L. Vendramin.
+[A note on IYB groups](https://arxiv.org/abs/2612.11565), by R. Cascella, and L. Vendramin.
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24935831.svg)](https://doi.org/10.5281/zenodo.24935831)
 
