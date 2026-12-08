@@ -12,7 +12,7 @@ _A note on IYB groups_, by R. Cascella, and L. Vendramin.
 * `candidates.g`: The file computes the list of groups of Lemma 3.1.
 * `192.g`: The file constructs the IYB structure for the 36 groups of order 192 of Lemma 3.1 (this proves Lemma 3.3). It takes about 4 hours.
 * `320.g`: The file constructs the IYB structure for the 2 groups of order 320 of Lemma 3.1 (this proves Lemma 3.3).
-* `384.g`: The file shows that the group with ID [384,569] is not IYB (Proposition 3.4).
+* `384.g`: The file shows that the group with ID `[384,569]` is not IYB (Proposition 3.4).
 
 The `.log` files contain the output of these calculations.
 
